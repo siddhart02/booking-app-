@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# env
+.env
+.env.local
+.env*.local
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# design reference material, not part of the app
+/ui_design/
+/stitch_clean_ui_design.zip
+
+.env.production
+stitch_minimalist_ui_concept.zip
+
+# harness-internal, not part of the app
+.claude/
